@@ -2,6 +2,8 @@ Flask Assets
 
 * http://www.bango29.com/compiled-and-minified-assets-with-flask-assets-webassets/
 
+http://maximebf.com/blog/2012/10/building-websites-in-python-with-flask/
+
     from flask import Flask, render_template, url_for
     from flask.ext.assets import Environment, Bundle
 
