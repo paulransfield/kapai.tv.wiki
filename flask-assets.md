@@ -4,6 +4,9 @@ Flask Assets
 
 http://maximebf.com/blog/2012/10/building-websites-in-python-with-flask/
 
+https://github.com/trtg/flask_assets_tutorial/commit/1ffcdc3bae698d63f3f42274a2a68d7fbf725f85
+
+
     from flask import Flask, render_template, url_for
     from flask.ext.assets import Environment, Bundle
 
