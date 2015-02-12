@@ -1,6 +1,6 @@
-#based on YAML syntax ... # denotes comments
+ # based on YAML syntax ... # denotes comments
 
-# report requirements: how profitable was event id####, at a given point in time, and over a specied period of time, if payments are directly related to URL or html page requests
+ # report requirements: how profitable was event id####, at a given point in time, and over a specied period of time, if payments are directly related to URL or html page requests
 
 ---
 on_line_event:
